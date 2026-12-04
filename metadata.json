@@ -1,0 +1,6 @@
+{
+  "name": "Aksara Atelier",
+  "description": "Studio desain undangan pernikahan dan acara dengan pilihan bahan kertas cetak, siap cetak PDF, serta undangan website interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
